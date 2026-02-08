@@ -720,7 +720,10 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 - Level 15: /doma_v_izbe/ - RGB hex kódy → abc123:123abc → /opilec/
 - Level 16: /opilec/ - ZV414BC encipher.it → karosa → krcma:skodov → /kamenista_dolina/
 - Level 17: /kamenista_dolina/ - YouTube video ID → prezident encipher → prekrasne:vyhlady → /na_vyhliadke/
-- Level 18: /na_vyhliadke/ - GIF kalkulačka, napoveda.rar heslo "9" → CYKLOTURA NAPRIEC SLOVENSKOM (IN PROGRESS)
+- Level 18: /na_vyhliadke/ - GIF kalkulačka → KLASTORISKO → tridsatdva hex → zakrutene:schodisko → /vo_vyhliadke/
+- Level 19 (fake): /vo_vyhliadke/ - decoy level, next URL in HTML comment → /vychod_slnka/
+- Level 19 (real): /9HUo1-PwZ1/ - hidden in last 10 bytes of L19 image, 25 PNG puzzle → IN PROGRESS
+- Level 20 (fake): /vychod_slnka/ - decoy level
 
 **Subory ulozene v /home/user/manik/levels/:**
 - 01/ až 18/ - README.md pre každý level
