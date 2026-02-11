@@ -721,9 +721,10 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 - Level 16: /opilec/ - ZV414BC encipher.it → karosa → krcma:skodov → /kamenista_dolina/
 - Level 17: /kamenista_dolina/ - YouTube video ID → prezident encipher → prekrasne:vyhlady → /na_vyhliadke/
 - Level 18: /na_vyhliadke/ - GIF kalkulačka → KLASTORISKO → tridsatdva hex → zakrutene:schodisko → /vo_vyhliadke/
-- Level 19 (fake): /vo_vyhliadke/ - decoy level, next URL in HTML comment → /vychod_slnka/
-- Level 19 (real): /9HUo1-PwZ1/ - hidden in last 10 bytes of L19 image, 25 PNG puzzle → IN PROGRESS
+- Level 19 (fake): /vo_vyhliadke/ - decoy level, hidden URL in last 10 bytes of image
+- Level 19 (real): /9HUo1-PwZ1/ - 25 PNG puzzle + cyklotrip photos → GIF message "DO DEDINY" → sever:juh
 - Level 20 (fake): /vychod_slnka/ - decoy level
+- Level 20 (real): /do_dediny/ - číslo 383935303445343437 (corrupted PNG header), súbor "dvor" (RAR) → IN PROGRESS
 
 **Subory ulozene v /home/user/manik/levels/:**
-- 01/ až 18/ - README.md pre každý level
+- 01/ až 20/ - README.md pre každý level
