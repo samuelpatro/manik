@@ -674,35 +674,125 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 4. Dešifrovaný text: "Na plote oproti obecnemu uradu sa nachadza napis, odstranenim maleho 'u' dostavas meno a heslo"
 5. Nájsť nápis na plote oproti obecnému úradu v Lome nad Rimavicou
 
-**Status:** IN PROGRESS - Súbor dešifrovaný, hľadám nápis na plote
+**RIEŠENIE:**
+1. Nápis na plote v obci **Sihla** (nie Lom!): **KRCMA u SKODOV**
+2. Odstránením malého 'u' → krcma + skodov
+
+**Prihlasovacie údaje pre /kamenista_dolina/:**
+- **Username:** krcma
+- **Password:** skodov
+
+**Status:** COMPLETED
 
 ---
 
-## Level 09 - Rozsiahle hľadanie
+## Level 17
+@levels/17/README.md
+**URL:** https://manik.sk/hra/kamenista_dolina/
 
-**Hint z Level 08:** "sused a obec ťa odnavigujú ďalej"
-- Sused = dominik
-- Obec = rykyncice
+**Autentifikácia:** krcma / skodov
 
-**Skúšané URL kombinácie (všetky 404):**
-- dominik_rykyncice, rykyncice_dominik, dominik-rykyncice
-- dominikrykyncice, rykyncicedominik
-- dominik_bzenica, dominik_hradok, dominik_krupina
-- sused_obec, obec_sused, sused_a_obec
-- dominik_les, v_lese_dominik, les_dominik
-- dominik_kafka, kafka_dominik, zoltan_dominik
-- naviguj, navigacia, smer, cesta, dalej
-- GPS súradnice: 48_18, 4828_1898
-- PSČ: 96271
-- Desiatky ďalších kombinácií
+**Popis:** "V krásnej doline .."
 
-**Status:** NEÚSPEŠNE - URL pre Level 09 nebola nájdená
+**RIEŠENIE:**
+1. YouTube video ID `1hHcWSUxQB8` skrytý v obrazok.jpg (strings)
+2. Súbor `riadok` (RAR s poškodeným headerom) - heslo = YouTube ID
+3. Súbor `prezident` (encipher.it) - heslo = YouTube ID (použité 2x!)
+4. Dešifrované: credentials pre ďalší level
+
+**Prihlasovacie údaje pre /na_vyhliadke/:**
+- **Username:** prekrasne
+- **Password:** vyhlady
+
+**Status:** COMPLETED
+
+---
+
+## Level 18
+@levels/18/README.md
+**URL:** https://manik.sk/hra/na_vyhliadke/
+
+**Autentifikácia:** prekrasne / vyhlady
+
+**Popis:** "Nachádzaš sa pod vyhliadkou a chceš sa dostať hore .."
+
+**RIEŠENIE:**
+1. GIF kalkulačka (Gustáv Ivan František = GIF) s MNK premapovaním
+2. 43657381 → MNK → 60072028 → XOR = **9**
+3. Napoveda RAR (heslo 9): "CYKLOTURA NAPRIEC SLOVENSKOM"
+4. Posledných 9 číslic z dlhého čísla → suma = 28 → 028.jpg
+5. KLÁŠTORISKO → pozície v dlhom čísle → suma = **32**
+6. "tridsatdva" → hex → súbor s credentials
+
+**Prihlasovacie údaje pre /vo_vyhliadke/:**
+- **Username:** zakrutene
+- **Password:** schodisko
+
+**Status:** COMPLETED
+
+---
+
+## Level 19 (fake)
+**URL:** https://manik.sk/hra/vo_vyhliadke/
+
+**Popis:** Decoy level - "Level 19?" s otáznikom
+
+**RIEŠENIE:** Posledných 10 bajtov obrazok.jpg = `/9HUo1-PwZ1` → skutočný Level 19
+
+**Status:** COMPLETED
+
+---
+
+## Level 19 (real)
+@levels/19/README.md
+**URL:** https://manik.sk/hra/9HUo1-PwZ1/
+
+**Popis:** "Stále sa nachádzaš na rozhľadni .."
+
+**RIEŠENIE:**
+1. 25 PNG súborov → zoradenie podľa písmen → GIF data header
+2. Súbor "zoznam" = 9 indícií na fotky z manik.sk/cyklotrip
+3. 9 stiahnutých súborov obsahujú GIF písmená (D,O,—,E,|,N,Y)
+4. Číslo 918949356 → pozície → správa **"DO DEDINY"**
+5. Kompas na obrazku: S/J/V/Z → svetové strany
+
+**Prihlasovacie údaje pre /do_dediny/:**
+- **Username:** sever
+- **Password:** juh
+
+**Status:** COMPLETED
+
+---
+
+## Level 20
+@levels/20/README.md
+**URL:** https://manik.sk/hra/do_dediny/
+
+**Autentifikácia:** sever / juh
+
+**Popis:** "Vybral si sa do dediny a po ceste si sa zastavil na takomto laze .."
+
+**HTML komentár:** `<!-- Wiktória je kamarátka -->`
+
+**Hinty:**
+1. nájdi prvý dôležitý súbor a oprav prvých 8 hexadecimálnych bajtov
+2. získaj všetky lazy
+3. nájdi druhý dôležitý súbor a pomôž si názvom obce
+4. nahraď otáznik
+5. výsledok z dvoch lazov ťa pustí do ďalšieho levelu
+
+**Čo vieme:**
+- Číslo na budove: **383935303445343437** → hex = "89504E447" (corrupted PNG header)
+- Súbor **dvor** (RAR, 28,878 bytes) - heslo "rykyncice" extrahuje s chybou
+- Potrebné: nájsť prvý súbor (corrupted PNG), opraviť header, nájsť dva "lazy"
+
+**Status:** IN PROGRESS
 
 ---
 
 ## Zhrnutie celkoveho postupu
 
-**Dokoncene levely:**
+**Dokoncene levely (1-19):**
 - Level 01: Klucova dierka → /level_02/
 - Level 02: Napis "Petra" → /petra/
 - Level 03: Zla hlavicka → /zahrada/
@@ -712,19 +802,20 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 - Level 07: RAR heslo "sedem", produkty SOLVEX:HUMDREX → /pred_domom/
 - Level 08: meno.mp3 → ID.rar heslo "dominik" → SME.sk c/4868666 → dominik+rykyncice
 - Level 09: /do_dediny/ - sever:juh (navigácia = svetové strany)
-- Level 10: /kopec/ - KRAL FRANTISEK → 36139887223419.ne → rychlejsie → hex → 1464928
-- Level 11: /1464928/ - CP850: 118 114 97 107 = vrak, 97 117 116 111 = auto → vrak:auto
-- Level 12: /na_lazoch/ - PRIEVAN markery + kluc.txt → T9 → KUCHYNA + 12 = kuchyna12
-- Level 13: /kuchyna12/ - LATINSKY cipher → lienka = Coccinella septempunctata → alleniccoc:atatcnupmetpes
+- Level 10: /kopec/ - KRAL FRANTISEK → periodicka tabulka → 36139887223419.ne → rychlejsie hex → 1464928
+- Level 11: /1464928/ - CP850: vrak:auto
+- Level 12: /na_lazoch/ - PRIEVAN markery + kluc.txt T9 → KUCHYNA + 12 = kuchyna12
+- Level 13: /kuchyna12/ - LATINSKY cipher → Coccinella septempunctata → zrkadlo → alleniccoc:atatcnupmetpes
 - Level 14: /latrina/ - Base64 3x → terakota ZIP → vylet/den3 → utekac:havrilovo
-- Level 15: /doma_v_izbe/ - RGB hex kódy → abc123:123abc → /opilec/
-- Level 16: /opilec/ - ZV414BC encipher.it → karosa → krcma:skodov → /kamenista_dolina/
-- Level 17: /kamenista_dolina/ - YouTube video ID → prezident encipher → prekrasne:vyhlady → /na_vyhliadke/
-- Level 18: /na_vyhliadke/ - GIF kalkulačka → KLASTORISKO → tridsatdva hex → zakrutene:schodisko → /vo_vyhliadke/
-- Level 19 (fake): /vo_vyhliadke/ - decoy level, hidden URL in last 10 bytes of image
-- Level 19 (real): /9HUo1-PwZ1/ - 25 PNG puzzle + cyklotrip photos → GIF message "DO DEDINY" → sever:juh
-- Level 20 (fake): /vychod_slnka/ - decoy level
-- Level 20 (real): /do_dediny/ - číslo 383935303445343437 (corrupted PNG header), súbor "dvor" (RAR) → IN PROGRESS
+- Level 15: /doma_v_izbe/ - RGB hex kódy → abc123:123abc
+- Level 16: /opilec/ - ZV414BC encipher.it → karosa → KRCMA u SKODOV → krcma:skodov
+- Level 17: /kamenista_dolina/ - YouTube video ID → prezident encipher → prekrasne:vyhlady
+- Level 18: /na_vyhliadke/ - GIF kalkulačka → KLASTORISKO → tridsatdva hex → zakrutene:schodisko
+- Level 19 (fake): /vo_vyhliadke/ - decoy, hidden URL in last 10 bytes
+- Level 19 (real): /9HUo1-PwZ1/ - 25 PNG puzzle + cyklotrip → "DO DEDINY" → sever:juh
+
+**Aktuálny level:**
+- Level 20: /do_dediny/ - corrupted PNG header, RAR súbor "dvor" → IN PROGRESS
 
 **Subory ulozene v /home/user/manik/levels/:**
 - 01/ až 20/ - README.md pre každý level

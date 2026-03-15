@@ -11,11 +11,12 @@ Solve all levels of the puzzle game and document progress.
 ## Folder Structure
 ```
 /home/user/manik/
-├── claude.md          - This file (project overview)
+├── README.md          - Short repo description
+├── CLAUDE.md          - This file (project overview & instructions)
 ├── GAME_PROGRESS.md   - Detailed progress, solutions, and current status
 └── levels/            - Downloaded assets and analysis per level
-    ├── 10/            - Level 10 files
-    └── 11/            - Level 11 files (current)
+    ├── 01/ - 19/      - Solved levels (README.md + downloaded files each)
+    └── 20/            - Current level (IN PROGRESS)
 ```
 
 ## Where To Find Information
@@ -97,6 +98,6 @@ Pri každom obrázku VŽDY skontroluj:
 @GAME_PROGRESS.md
 
 ### Current Level (auto-load latest only)
-@levels/18/README.md
+@levels/20/README.md
 
-**Note:** Previous level READMEs are available at `levels/01/` through `levels/17/`. Check them if you need context about solved puzzles or patterns used in earlier levels.
+**Note:** Previous level READMEs are available at `levels/01/` through `levels/19/`. Check them if you need context about solved puzzles or patterns used in earlier levels.
