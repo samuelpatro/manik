@@ -774,19 +774,19 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 
 **HTML komentár:** `<!-- Wiktória je kamarátka -->`
 
-**Hinty:**
-1. nájdi prvý dôležitý súbor a oprav prvých 8 hexadecimálnych bajtov
-2. získaj všetky lazy
-3. nájdi druhý dôležitý súbor a pomôž si názvom obce
-4. nahraď otáznik
-5. výsledok z dvoch lazov ťa pustí do ďalšieho levelu
+**RIEŠENIE:**
+1. "Wiktória je kamarátka" → Wiktionary/Wikipedia → Zaježová má lazy (osady)
+2. 11 lazy = súbory na serveri, každý obsahuje pár písmen
+3. "sekier" = "abeceda" → zoradiť abecedne
+4. Stĺpec 1: **KALINKA**, Stĺpec 2: **PODKOREN**
+5. "dvor" RAR → heslo **pliesovce** (názov obce) → base64 JPEG s URL
+6. URL: /sekierska_kuchyna/, credentials: kalinka:podkoren
 
-**Čo vieme:**
-- Číslo na budove: **383935303445343437** → hex = "89504E447" (corrupted PNG header)
-- Súbor **dvor** (RAR, 28,878 bytes) - heslo "rykyncice" extrahuje s chybou
-- Potrebné: nájsť prvý súbor (corrupted PNG), opraviť header, nájsť dva "lazy"
+**Prihlasovacie údaje pre /sekierska_kuchyna/:**
+- **Username:** kalinka
+- **Password:** podkoren
 
-**Status:** IN PROGRESS
+**Status:** COMPLETED
 
 ---
 
@@ -813,9 +813,13 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 - Level 18: /na_vyhliadke/ - GIF kalkulačka → KLASTORISKO → tridsatdva hex → zakrutene:schodisko
 - Level 19 (fake): /vo_vyhliadke/ - decoy, hidden URL in last 10 bytes
 - Level 19 (real): /9HUo1-PwZ1/ - 25 PNG puzzle + cyklotrip → "DO DEDINY" → sever:juh
+- Level 20: /do_dediny/ - Zaježová lazy (11 osád) → KALINKA:PODKOREN → /sekierska_kuchyna/
 
 **Aktuálny level:**
-- Level 20: /do_dediny/ - corrupted PNG header, RAR súbor "dvor" → IN PROGRESS
+- Level 21: /sekierska_kuchyna/ - kalinka:podkoren → IN PROGRESS
+
+**Vyriešený level 20:**
+- Level 20: /do_dediny/ - Zaježová lazy → KALINKA:PODKOREN, dvor RAR heslo pliesovce → /sekierska_kuchyna/
 
 **Subory ulozene v /home/user/manik/levels/:**
 - 01/ až 20/ - README.md pre každý level

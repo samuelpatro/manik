@@ -24,50 +24,63 @@
 ## Obrazky
 - **obrazok.jpg** - vidiecka scena s plotom, cestou a budovami
   - Číslo na budove: **383935303445343437**
-  - Hex decode: 38 39 35 30 34 45 34 34 37 → ASCII "89504E447"
-  - Takmer PNG header (89 50 4E 47) s extra "4"
-- **dom.jpg** - starý dom/stodola s červenou strechou a kamenným oblúkom dvere
-  - Lightbox cez image map (coords: 367, 327, 400, 367)
+- **dom.jpg** - starý dom/stodola s červenou strechou
 
-## Nájdené súbory
-- **dvor** - RAR archív (28,878 bytes)
-  - Šifrovaný, obsahuje súbor "dvor"
-  - Heslo "rykyncice" → extrakcia 94% → checksum error
-  - Extrahovaný súbor (corrupt): 49,565 bytes, začína 09 09 00 00...
-  - Pravdepodobne DRUHÝ dôležitý súbor (hint 3: pomôž si názvom obce)
+## RIEŠENIE
 
-## Analýza
+### Krok 1: Nájdenie lazy (osád Zaježovej)
+Hint "Wiktória je kamarátka" → pozri Wiktionary/Wikipédiu pre "laz"
+Zaježová (obec pri Pliešovciach) má lazy s vlastnými názvami.
 
-### Číslo 383935303445343437
-- Hex pairs: 38 39 35 30 34 45 34 34 37 (9 bytes)
-- ASCII: "89504E447" = corrupted PNG header (89504E47 + extra "4")
-- Hint 1: "oprav prvých 8 hex bajtov" = fix PNG header?
-- Správny PNG header: 89 50 4E 47 0D 0A 1A 0A (8 bytes)
+### Krok 2: Získanie VŠETKÝCH lazy
+Z Wikipédie: Zaježová má 11 lazov. Každý laz je súbor na serveri:
 
-### Wiktória je kamarátka
-- Wiktória = Wiktionary (slovník)
-- Slovník je kamarátka = dictionary is your friend
-- Pravdepodobne: pozri "laz" vo Wiktionary pre správne skloňovanie
+| Laz (abecedne) | Obsah | Letter 1 | Letter 2 |
+|----------------|-------|----------|----------|
+| blyskavica | k p | k | p |
+| bukovina | a o | a | o |
+| dolinky | l d | l | d |
+| dubina | i k | i | k |
+| korienky | n o | n | o |
+| podlysec | k r | k | r |
+| podriman | a e | a | e |
+| podsekier | (space)(space)n | (space) | n |
+| polomy | (empty) | - | - |
+| riman | `<img src="data:image/jpeg;base64,?">` | ? | ? |
+| sekier | abeceda | INSTRUCTION | - |
 
-### Dve lazy → credentials
-- Hint 5: "výsledok z dvoch lazov ťa pustí do ďalšieho levelu"
-- Dva laz-y = username a password pre ďalší level
-- Cieľ je pravdepodobne /na_lazoch/ alebo iná URL
+### Krok 3: Dekódovanie
+- **sekier** = "abeceda" → zoradiť lazy ABECEDNE
+- Stĺpec 1 (abecedne): k-a-l-i-n-k-a-(space) = **KALINKA**
+- Stĺpec 2 (abecedne): p-o-d-k-o-r-e-n = **PODKOREN**
+- **polomy** = prázdny (separator)
+- **riman** = `<img ...?>` → otáznik (hint 4: "nahraď otáznik")
 
-## Čo ešte treba
-1. **Nájsť prvý dôležitý súbor** - s corrupted PNG header
-2. **Opraviť jeho header** na platný PNG → zobrazí "lazy" (lúky)
-3. **Opraviť dvor RAR** - buď nájsť správne heslo alebo fixnúť corrupted bytes
-4. **Nahradiť otáznik** - zatiaľ neznáme kde je otáznik
-5. **Spojiť dva laz-y** do username:password
+### Krok 4: Druhý dôležitý súbor (dvor)
+- Súbor **dvor** = RAR archív (28,878 bytes)
+- Hint 3: "pomôž si názvom obce" → obec = **Pliešovce** (Zaježová patrí pod Pliešovce)
+- Heslo: **pliesovce**
+- Obsah: textový súbor s base64-encoded JPEG obrázkom
+- Obrázok zobrazuje:
+  - **http://manik.sk/hra/sekierska_kuchyna** (URL ďalšieho levelu)
+  - "meno a heslo zatial vsak nemas .." (credentials sú z lazy)
 
-## Testované súbory (404)
-- laz, lazy, lazov, laze, lazoch, lazom, lazmi, lazisko
-- prvy, druhy, subor, subor1, subor2, prvylaz, druhylaz
-- stodola, humno, plot, ohrada, luka, pole, kopanina, kopanica
-- rykyncice, bzenica, hradok, krupina
-- 383935303445343437, 89504E447, 89504E47
-- Stovky ďalších kombinácií
+### Krok 5: Výsledok
+- Dva "lazy" = dva stĺpce písmen = **KALINKA** a **PODKOREN**
+- Credentials pre /sekierska_kuchyna/: **kalinka:podkoren**
+
+## Súbory
+- obrazok.jpg - hlavný obrázok
+- dom.jpg - lightbox obrázok domu
+- dvor (RAR) - šifrovaný archív (heslo: pliesovce)
+- dvor_extracted.txt - obsah archívu (base64 JPEG)
+- dvor_image.jpg - dekódovaný JPEG s URL a hintom
+- 11 lazy súborov: blyskavica, bukovina, dolinky, dubina, korienky, podlysec, podriman, podsekier, polomy, riman, sekier
+
+## Ďalší level
+- **URL:** https://manik.sk/hra/sekierska_kuchyna/
+- **Auth:** kalinka:podkoren
+- **Level:** 21
 
 ## Status
-**IN PROGRESS** - súbor `dvor` nájdený, hľadáme prvý dôležitý súbor
+**VYRIEŠENÉ ✓**
