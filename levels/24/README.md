@@ -31,6 +31,12 @@ IG5
 - skúšané názvy súborov v /na_hrebeni/ (404): hipologia, LS0, aW5, cm1, IG5
 - tabuľka víťazov (vitazi.html) naznačuje, že do konca hry ostáva už len málo levelov
 
+### Wayback Machine (2026-12-12)
+- web.archive.org bol 12.12.2026 "temporarily offline" (zo sandboxu 502), zoznam archivovaných adries poslal Samuel
+- archív obsahuje starú prvú verziu hry (2005-2008): /hra/level01/, level02/, level3/, 3/, 64/, altanok/, cd/, chodba/, cskom/, eskam/, Eskom/, Hudba/, izba/ (13brk.html, 13krb.html), komin/, kramare (ciara.jpg, ciara.rar), kufor/ (level02.jpg), leonardo/ + leonardo/zoznam/ (level08.jpg), obraz/, odkazy/, sms/, vkaravane/, popis.html, vitazi.html, guestbook/, zvuk.mp3, plus /hra0/, /hra2/, /hradva
+- snapshoty na pozretie: vitazi.html 20070206060736, leonardo/ 20070317232950, leonardo/zoznam/ 20070317193844, popis.html 20051220083208
+- fotka koní nie je z reportáže Dukla (Strmá prť, cast3/036-038.jpg sú iné zábery)
+
 ## Súbory
 - page.html, obrazok.jpg
 
