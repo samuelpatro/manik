@@ -44,6 +44,12 @@
 ### Skúšané názvy súborov v /na_povale/ (všetky 404)
 mapa, korensky_vrch, korensky-vrch, korenskyvrch, korensky, 840, 048, chrastiecky, blyskavica, sajov_laz, sajov-laz, suradnice, dylan
 
+### Krok 1 VYRIEŠENÝ: súbor `javorie`
+- priesečník 19°17' / 48°27' leží na svahu vrchu **Javorie** (1044 m), po ktorom je pomenovaná aj celá mapa
+- `/na_povale/javorie` (138 B) = hex text → `POKE1024,4:POKE1025,9:POKE1026,26:POKE1027,26:POKE1028,25:POKE1030,55`
+- Commodore 64 BASIC, 1024 = začiatok obrazovej pamäte, screen kódy 4,9,26,26,25 = D,I,Z,Z,Y a 55 = 7 → na obrazovke **DIZZY 7**
+- Dizzy 7 = Crystal Kingdom Dizzy (hint 2: programovanie a hranie)
+
 ### Otvorené otázky
 - prečo je pri 27 znak stupňa (°) a nie minúty: možno nejde o dvojicu minút zo siete mapy
 - názov súboru môže mať príponu alebo byť zložený priamo zo súradníc
