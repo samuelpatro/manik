@@ -743,9 +743,29 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 
 ---
 
+## Level 21
+@levels/21/README.md
+**URL:** https://manik.sk/hra/sekierska_kuchyna/
+
+**Autentifikácia:** kalinka / podkoren
+
+**RIEŠENIE:**
+1. Grécke písmená na lavici (β δ θ μ ψ) = súbory beta, delta, theta, mi, psi → pásiky osemsmerovky 15x15, poradie podľa štítkov na stol.jpg
+2. 7 jabĺk × 3 kotúče − 2 fľaše = 19 + žltý "?" → "Level 19?" → dolezite.rar
+3. Heslo RAR: **jablka** (presmyčka BAJKAL) → slova.txt, 41 slov na vyškrtanie → ostane **FESTIVAL**
+4. Krabica cestovín "Fornini" má zabielenú značku **Fattorie & Pandea** (realm /festival/ = "fattorie")
+
+**Prihlasovacie údaje pre /festival/:**
+- **Username:** fattorie
+- **Password:** pandea
+
+**Status:** COMPLETED
+
+---
+
 ## Zhrnutie celkoveho postupu
 
-**Dokoncene levely (1-20, okrem neznámeho Level 09):**
+**Dokoncene levely (1-21, okrem neznámeho Level 09):**
 - Level 01: Klucova dierka → /level_02/
 - Level 02: Napis "Petra" → /petra/
 - Level 03: Zla hlavicka → /zahrada/
@@ -768,13 +788,16 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 - Level 19 (real): /9HUo1-PwZ1/ - 25 PNG puzzle + cyklotrip → "DO DEDINY" → sever:juh
 - Level 20: /do_dediny/ - Zaježová lazy (11 osád) → KALINKA:PODKOREN → /sekierska_kuchyna/
 
+- Level 21: /sekierska_kuchyna/ - osemsmerovka z gréckych pásikov + dolezite.rar (jablka) → FESTIVAL, Fattorie & Pandea → fattorie:pandea
+
 **Aktuálny level:**
-- Level 21: /sekierska_kuchyna/ - kalinka:podkoren → IN PROGRESS
+- Level 22: /festival/ - fattorie:pandea → IN PROGRESS
 
 **Subory ulozene v /home/user/manik/levels/:**
 - 01/ až 20/ - README.md pre každý level
 - 09/ - obsahuje omylom stiahnuté súbory Level 20 (vid 09/README.md)
 - 19/ - fake Level 19 (/vo_vyhliadke/) + real/ podpriečinok, 19b/ - real Level 19 (/9HUo1-PwZ1/)
-- 21/ - aktuálny level
+- 21/ - Level 21
+- 22/ - aktuálny level
 
 **Všetky credentials 1-21 overené 2026-12-12 (HTTP 200).**
