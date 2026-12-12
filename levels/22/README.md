@@ -52,10 +52,15 @@ ABCDEFGHIJKLMNOPQRSTUVWXYZ
 - a kontakt: **Skype: kukucka01**
 - súbor `/festival/borovicka` = encipher.it text, heslo **kukucka01** → `K0ZMNkXl0zQ`
 
-### Krok 4: YouTube (hint 4, 5) - ROZPRACOVANÉ
+### Krok 4: YouTube (hint 4)
 - K0ZMNkXl0zQ = YouTube video **"Musica Natura - Hudci"** (kanál Mnk, 8:52, nahrané 25.3.2013)
-- hint 4: v čase **1:15 a 1:18** je vo videu niečo, čo dá názov súboru - treba pozrieť (zo sandboxu sa video nedá stiahnuť)
-- hint 5: názov pesničky = **Hudci** (pomôcka k "tomu, čo leží na priedomí")
+- v čase 1:15 a 1:18 zaznie slovo **drevo** (overil Samuel; zo sandboxu sa video nedá stiahnuť)
+- súbor `/festival/drevo` (obyčajný text): **48.477758,19.204857**
+
+### Krok 5: Google Mapy (hint 5, 6) - ROZPRACOVANÉ
+- súradnice = Zaježová (Pliešovce), budova č. 132 podľa OpenStreetMap
+- treba pozrieť Google Mapy / Street View / fotky na tomto mieste: kto alebo čo "leží na priedomí"
+- pomôcka: názov pesničky = **Hudci**; ďalšie nepoužité indície: 'maly domcek', číslo levelu 22
 
 ### Hint 7 (pripravené)
 - "Nemci z Lipska, najprv ona, potom on" = zápis cast5/anja.jpg: **ANJA + ANDRÉ** (from Germany, near Leipzig)
@@ -65,6 +70,7 @@ ABCDEFGHIJKLMNOPQRSTUVWXYZ
 - festival.rar (heslo e7436oc), krizovka.png, krizovka_riesenie.png
 - mesiac.rar (heslo 306), mesiac.txt
 - jeep_vychod_den2_087.jpg, dukla_cast4_kucka.jpg, dukla_cast5_anja.jpg, dukla_cast5_rado.jpg (slepá ulička)
+- drevo.txt (súradnice)
 - borovicka.enc (heslo kukucka01), decrypt_encipher.py - funkčný dešifrovač encipher.it (`python3 decrypt_encipher.py subor heslo`)
 
 ## Status
