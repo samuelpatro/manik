@@ -51,6 +51,24 @@ IG5
 - pavučiny na obrázkoch starších levelov: nič použiteľné (viditeľné len na lampáši v Level 06)
 - krajina na fotke vyzerá ako karpatská polonina (možno Ukrajina), "celok" môže byť aj geomorfologický celok (neoverené)
 
+## Ďalšie kroky (stav pri prerušení 2026-12-12)
+**Otvorené hinty**
+- hint 1: tri zo štyroch "mien" chýbajú (zatiaľ len LIPA z hlavičky JPEG); nevieme, čo je "celok"
+- hint 2: čo presne sú "pavučiny zanechané časom" (Wayback Machine? písmo Webdings, kde `"` = pavučina? pavučiny na fotke?)
+- hint 3: "najväčšie meno" = URL ďalšieho levelu, "5 nádob" = meno a heslo (nevieme)
+
+**Nevyskúšané výklady**
+1. štyri mená = štyri kone: farby (vranik, belus, hnedak, sivko) alebo plemená (LIPA → lipican, v Karpatoch hucul); "najväčšie" = najväčší kôň alebo najdlhšie meno
+2. "celok" = geomorfologický celok / pohorie na fotke; mená = vrchy na hrebeni, "najväčšie" = najvyšší vrch
+3. mená zložené z písmen slova HIPOLOGIA (LIPA, OLGA, POLA, ...)
+4. blok LS0/aW5/cm1/IG5 doplniť o štvrtý znak v každom riadku (text `--?in?rm? n?`)
+5. sk.wikipedia "Hipológia" a jej história úprav (zo sandboxu Wikipedia vracala 404, treba skúsiť znova)
+
+**Čo treba od Samuela / z archívu**
+- zistiť, kde bola fotka koní odfotená (ktorá Manikova reportáž; vyzerá ako ukrajinská polonina)
+- web.archive.org zo sandboxu nefunguje; stránky starej hry treba vkladať ručne (zaujímavé: /hra/kramare, /hra/izba/, /hra/obraz/, /hra/popis.html)
+- pravidlo: žiadne hádanie mien súborov ani loginov, len kroky odvodené z indícií
+
 ## Súbory
 - page.html, obrazok.jpg
 
