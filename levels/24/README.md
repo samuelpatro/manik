@@ -43,6 +43,14 @@ IG5
 - snapshoty na pozretie: vitazi.html 20070206060736, leonardo/ 20070317232950, leonardo/zoznam/ 20070317193844, popis.html 20051220083208
 - fotka koní nie je z reportáže Dukla (Strmá prť, cast3/036-038.jpg sú iné zábery)
 
+
+### Slepé uličky (2026-12-12 popoludní)
+- stará tabuľka víťazov (snapshot 20080914001500, 51 prezývok): žiadna prezývka nesúvisí s HIPOLOGIA/LIPA ani s koňmi
+- leonardo/zoznam/zoznam.gif nie je v archíve, level08.jpg je archivovaný ako 404 → starý zoznam lekárov sa nedá získať
+- blok LS0/aW5/cm1/IG5: žiadne poradie čítania (riadky, stĺpce, had, diagonály) nedáva súvislý Base64 text; reťazce sa nenachádzajú v žiadnom súbore z levelov 1-23
+- pavučiny na obrázkoch starších levelov: nič použiteľné (viditeľné len na lampáši v Level 06)
+- krajina na fotke vyzerá ako karpatská polonina (možno Ukrajina), "celok" môže byť aj geomorfologický celok (neoverené)
+
 ## Súbory
 - page.html, obrazok.jpg
 
