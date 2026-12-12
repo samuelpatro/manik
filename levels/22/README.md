@@ -44,24 +44,28 @@ ABCDEFGHIJKLMNOPQRSTUVWXYZ
 - heslo = súčet spodného riadku legendy stĺpcov (riadok obsahujúci 28) = **306**
 - obsah: "Aby si mohol pokracovat, potrebujes najst 'najväčší príspevok' z najvacsej reportaze"
 
-### Krok 3: Najväčší príspevok
-- najväčšia reportáž = manik.sk/dukla/ (Cesta hrdinov SNP, 6 častí, 32 dní)
-- príspevky = zápisy ľudí do Manikovho zápisníka (misinka, durkova, minna, palo, iva, anka, jason, anja, dominika, rado, ...)
-- najväčší (dvojstrana 880x600) = **cast5/rado.jpg** (Rado, Peťo, Ema a Dáša, 24.07.09)
-- zoznam v zápise: kopec km, stopovanie, kopec komárov, málo červených značiek, **pekné počasie** (5. bod), trošku bus, ...
+### Krok 3: Najväčší príspevok (hint 3)
+- najväčšia reportáž = manik.sk/dukla/ (Cesta hrdinov SNP 2009, 6 častí, 32 dní)
+- v 4. časti je panoráma **cast4/kucka.jpg** s popisom "Najväčší príspevok v zápisníku od milej Kučky"
+  (pozor: cast5/rado.jpg je tiež dvojstrana, ale nie je to ono)
+- v zápise je číslovaný zoznam: 1. teplá sprcha, 2. teplá polievka, 3. bylinkový čajík, 4. suché ponožky, **5. BOROVIČKA**
+- a kontakt: **Skype: kukucka01**
+- súbor `/festival/borovicka` = encipher.it text, heslo **kukucka01** → `K0ZMNkXl0zQ`
+
+### Krok 4: YouTube (hint 4, 5) - ROZPRACOVANÉ
+- K0ZMNkXl0zQ = YouTube video **"Musica Natura - Hudci"** (kanál Mnk, 8:52, nahrané 25.3.2013)
+- hint 4: v čase **1:15 a 1:18** je vo videu niečo, čo dá názov súboru - treba pozrieť (zo sandboxu sa video nedá stiahnuť)
+- hint 5: názov pesničky = **Hudci** (pomôcka k "tomu, čo leží na priedomí")
 
 ### Hint 7 (pripravené)
 - "Nemci z Lipska, najprv ona, potom on" = zápis cast5/anja.jpg: **ANJA + ANDRÉ** (from Germany, near Leipzig)
-
-### Otvorené
-- hint 3: "piaty bod" + login do Skype - zatiaľ nenájdené (súbory pekne_pocasie, domcek a pod. neexistujú)
-- hint 4: 1:15 a 1:18 (YouTube?), hint 5: kto leží na priedomí + názov pesničky
 
 ## Súbory
 - page.html, obrazok.jpg
 - festival.rar (heslo e7436oc), krizovka.png, krizovka_riesenie.png
 - mesiac.rar (heslo 306), mesiac.txt
-- jeep_vychod_den2_087.jpg, dukla_cast5_rado.jpg, dukla_cast5_anja.jpg
+- jeep_vychod_den2_087.jpg, dukla_cast4_kucka.jpg, dukla_cast5_anja.jpg, dukla_cast5_rado.jpg (slepá ulička)
+- borovicka.enc (heslo kukucka01), decrypt_encipher.py - funkčný dešifrovač encipher.it (`python3 decrypt_encipher.py subor heslo`)
 
 ## Status
 **IN PROGRESS**
