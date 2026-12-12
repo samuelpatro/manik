@@ -21,5 +21,33 @@
 4. z výsledku získaj binárny súbor a oprav ho podľa potreby
 5. 11 miestne heslo ti poradia Oliver Twins
 
+## Doterajšie zistenia (2026-12-12)
+
+### obrazok.jpg
+- starý dom s rebríkom na povalu; bez skrytých dát (strings, koniec súboru, EXIF nič)
+- vľavo hore je text prevrátený zvislo (hore nohami); po prevrátení: **17' 27°**
+
+### mapa.jpg (hint 1)
+- `/na_povale/mapa.jpg` existuje (19 980 528 B, 5998x6040, nie je v repozitári kvôli veľkosti)
+- turistická mapa Javorie - Ostrôžky 1:50 000, sieť po 1': dĺžka 19°03' až 19°33', šírka 48°15,5' až 48°36'
+- kalibrácia: 19°17' = x 2850, 19°27' = x 4783, 48°27' = y 2685, 48°17' = y 5570 (cca 193 px/min vodorovne, 290 px/min zvislo)
+- v súbore nie sú žiadne pripojené dáta ani komentáre
+
+### Kandidáti na miesto zo súradníc
+| dĺžka | šírka | čo je pri priesečníku |
+|-------|-------|------------------------|
+| 19°17' | 48°27' | svah pod Javorím: nápis "Korenský vrch", vrstevnica "840" hore nohami, blízko Blýskavica, Panský vŕšok |
+| 19°27' | 48°17' | "Chrastiečky", Strieborná 296,0, Horná Strehová |
+| 19°17' | 48°17' | Kaní vrch 483,9, Cífra |
+| 19°27' | 48°27' | Dlhá úboč, Laz, Vrchovina 784,9 |
+
+### Skúšané názvy súborov v /na_povale/ (všetky 404)
+mapa, korensky_vrch, korensky-vrch, korenskyvrch, korensky, 840, 048, chrastiecky, blyskavica, sajov_laz, sajov-laz, suradnice, dylan
+
+### Otvorené otázky
+- prečo je pri 27 znak stupňa (°) a nie minúty: možno nejde o dvojicu minút zo siete mapy
+- názov súboru môže mať príponu alebo byť zložený priamo zo súradníc
+- hinty 2-5 ukazujú na ZX Spectrum a hry Dizzy (Oliver Twins, postava Dylan; 11 znakov = možno "codemasters")
+
 ## Status
 **IN PROGRESS**
