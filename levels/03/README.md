@@ -7,7 +7,8 @@ Petra, ktorej si veril, ze sa ti postara o tvoju pivnicu ta pekne sklamala
 
 ## Riesenie
 - Hint "zla hlavicka" = v obrazku je skryta informacia
-- V hlavicke suboru je ukryte slovo "zahrada"
+- V hlavicke JPEG suboru je ako obycajny text ulozena cela URL `http://manik.sk/hra/zahrada/`
+- Najdene cez `strings obrazok.jpg | head` (prvy riadok)
 
 ## Subory
 - obrazok.jpg - fotka so skrytou informaciou v hlavicke

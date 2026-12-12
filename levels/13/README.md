@@ -16,6 +16,10 @@
 2. chrobáčika pozná každý (everyone knows the beetle/ladybug)
 3. niečo je na tejto kuchyni dôležité (something is important about this kitchen)
 
+## Súbory
+- page.html - HTML stránka levelu (stiahnutá 2026-12-12)
+- skrinka.psd, skrinka_extracted.jpg - obrázok zo skrinky
+
 ## Obrazky
 - **obrazok.jpg** - kuchyňa s skrinkami, lienkou, a textom
 

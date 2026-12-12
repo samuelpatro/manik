@@ -23,10 +23,31 @@
 - obrazok.jpg - závodné auto s číslami
 - Obsahuje clickable area → "../na_lazoch/"
 
+## RIEŠENIE ✓
+
+**Kľúč:** čísla rozhádzané na obrázku sú kódy znakov (CP850 / ASCII), nie písmená zo slova SALTO.
+- **118 114 97 107** = v r a k = **vrak**
+- **97 117 116 111** = a u t o = **auto**
+- Pozor: staršie poznámky nižšie čítali prvé číslo ako 100 ("drak"), správne je **118** ("vrak")
+- Hint o "nepotrebných písmenách závodníka" (SALTO 15 → ALT) bol slepá ulička
+
+**Prihlasovacie údaje pre /na_lazoch/:**
+- **Username:** vrak
+- **Password:** auto
+
+(Overené 2026-12-12: /na_lazoch/ s vrak:auto vracia 200)
+
 ## Ďalší level
 - **URL:** https://manik.sk/hra/na_lazoch/
-- **Status:** 401 (vyžaduje autentifikáciu)
-- Potrebné nájsť username:password z hintu o závodníkovi
+- **Auth:** vrak:auto
+- **Level:** 12
+
+## Status
+**VYRIEŠENÉ ✓**
+
+---
+
+# Historické poznámky z hľadania (pred riešením)
 
 ## Analýza hintu
 - Závodník: **SALTO** (viditeľné na aute)
@@ -81,8 +102,8 @@
 - Numbers from image as credentials
 - Exact case testing: SALTO:ALT, Drak:Arka
 
-## Status
-IN PROGRESS - 700+ kombinácií testovaných, všetky vracajú 401
+## Stav pred riešením
+700+ kombinácií testovaných, všetky vracajú 401 (neskôr vyriešené cez CP850, vid vyššie)
 
 ## Kafka tabuľka analýza (nová)
 - Vytvorená kompletná prevodová tabuľka: `/levels/kafka_table.md`

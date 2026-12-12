@@ -291,78 +291,31 @@ Sused ti povedal dolezite cislo: 4868666
 - rykyncice, krupina, sitno, kafka, zoltan
 - Všetky vracajú 404
 
-**Status:** PARTIALLY COMPLETED - Level 09 URL neznáma, ale /kopec/ (Level 10) nájdený
+**Status:** COMPLETED - Level 08 vyriešený; ďalší Level 09 URL neznáma, hra pokračuje cez /kopec/ (Level 10)
 
 ---
 
 ## Level 09
 @levels/09/README.md
-**URL:** https://manik.sk/hra/do_dediny/
+**URL:** NEZNÁMA
 
-**NÁJDENÁ URL!** Level 09 je na /do_dediny/ - vracia 401 (vyžaduje autentifikáciu)
+**Oprava (2026-12-12):** Staršie poznámky tu popisovali /do_dediny/ so sever:juh. To je v skutočnosti **Level 20**
+(stránka má nadpis "Level 20", credentials pochádzajú z Level 19). Riešenie je v sekcii Level 20.
 
-**Hint z Level 08:** "sused a obec ťa odnavigujú ďalej"
-- Sused = dominik (z meno.mp3 → ID.rar)
-- Obec = rykyncice (zo SME článku c/4868666)
+**Čo vieme:**
+- Hint z Level 08: "sused a obec ťa odnavigujú ďalej" (dominik + rykyncice)
+- Level 10 (/kopec/) je verejný a bol nájdený cez bit.ly/kafka-vynalezy, takže Level 09 sa dá preskočiť
+- Desiatky URL kombinácií (dominik, rykyncice, les, hradok, bzenica, ...) vracajú 404, zoznam v `levels/09/README.md`
 
-**PRÍSTUP ZÍSKANÝ!**
-- **Username:** sever
-- **Password:** juh
-
-**Odkiaľ:** Hint "odnavigujú" = navigácia = svetové strany!
-
-**HTML komentár:** `<!-- Wiktória je kamarátka -->`
-
-**Hinty z Level 09:**
-1. nájdi prvý dôležitý súbor a oprav prvých 8 hexadecimálnych bajtov
-2. získaj všetky lazy
-3. nájdi druhý dôležitý súbor a pomôž si názvom obce
-4. nahraď otáznik
-5. výsledok z dvoch lazov ťa pustí do ďalšieho levelu
-
-**Súbory:**
-- obrazok.jpg - laz/lúka s číslom **383935530344534347** na budove
-- dom.jpg - dom (lightbox, cez image map coords="367, 327, 400, 367")
-
-**Ďalší level:**
-- URL: https://manik.sk/hra/na_lazoch/
-- Status: 401 (vyžaduje autentifikáciu)
-- Potrebné identifikovať credentials z "dvoch lazov"
-
-**Analýza čísla 383935530344534347:**
-- 18 číslic = 9 hex bajtov
-- Prvých 16 znakov (8 bajtov): 3839355303445343
-- Posledné 2 znaky: 47 (hex = 'G', začiatok GIF)
-- Hex decode: 38=8, 39=9, 35=5, 53=S, 03=[ETX], 44=D, 53=S, 43=C → "895S[03]DSC"
-- Možná interpretácia: corrupted GIF header, 47 naznačuje GIF formát (GIF začína 47 49 46 = "GIF")
-
-**Interpretácia "Wiktória je kamarátka":**
-- Wiktória ≈ Wikipedia/Wiktionary - slovník je priateľ
-- Možno hint na hľadanie v slovenskom Wiktionary pre slovo "laz"
-- Slovo "laz" = "čistinka v lese zarastená trávou" (clearing in forest)
-
-**Hľadané súbory (všetky vrátili 404):**
-- laz*.jpg, laz*.gif, laz*.txt, lazy*.*, laz1, laz2
-- rykyncice*.*, *rykyncice*.*
-- prvy*.*, druhy*.*, dolezity*.*
-- 383935530344534347.*, 38393553.*, 47.*
-- GIF*.*, fix*.*, oprav*.*
-- Stovky ďalších kombinácií
-
-**Teória riešenia:**
-1. "Prvý dôležitý súbor" má corrupted header (38 39 35 53 03 44 53 43)
-2. Treba opraviť na GIF header (47 49 46 38 39 61...)
-3. "Druhý súbor" použiť názov obce (rykyncice)
-4. "Nahraď otáznik" - neznáme kde je otáznik
-5. Výsledok z dvoch lazov = username:password pre /na_lazoch/
-
-**Status:** IN PROGRESS - súbory nenájdené, hľadám "dôležité súbory"
+**Status:** NOT FOUND (preskočený, hra pokračuje cez /kopec/)
 
 ---
 
 ## Level 10
 @levels/10/README.md
 **URL:** https://manik.sk/hra/kopec/
+
+**Autentifikácia:** žiadna (verejný level)
 
 **Popis:** V lese si objavil tajné laboratórium Ing. Zoltána Kafku, inžiniera
 
@@ -423,7 +376,7 @@ Sused ti povedal dolezite cislo: 4868666
 - Ako sa pridáva "typ súboru z tabuľky podľa hodnoty 10"?
 - Je to 10. prvok (Neon), 10. prípona, alebo niečo iné?
 
-**Status:** MAJOR PROGRESS - Periodická tabuľka objavená, Facebook album nájdený
+**Medzistav (historické):** Periodická tabuľka objavená, Facebook album nájdený - finálne riešenie nižšie
 
 **Dva možné zdroje 14-miestneho čísla:**
 1. KRAL FRANTISEK → KR-AL-F-RA-N-TI-SE-K → 36139887223419 (periodická tabuľka)
@@ -792,7 +745,7 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 
 ## Zhrnutie celkoveho postupu
 
-**Dokoncene levely (1-19):**
+**Dokoncene levely (1-20, okrem neznámeho Level 09):**
 - Level 01: Klucova dierka → /level_02/
 - Level 02: Napis "Petra" → /petra/
 - Level 03: Zla hlavicka → /zahrada/
@@ -801,7 +754,7 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 - Level 06: SVIECKA → VEK:CAS → /dielna/
 - Level 07: RAR heslo "sedem", produkty SOLVEX:HUMDREX → /pred_domom/
 - Level 08: meno.mp3 → ID.rar heslo "dominik" → SME.sk c/4868666 → dominik+rykyncice
-- Level 09: /do_dediny/ - sever:juh (navigácia = svetové strany)
+- Level 09: NEZNÁMY - URL sa nenašla, /kopec/ je verejný a dá sa naň ísť priamo
 - Level 10: /kopec/ - KRAL FRANTISEK → periodicka tabulka → 36139887223419.ne → rychlejsie hex → 1464928
 - Level 11: /1464928/ - CP850: vrak:auto
 - Level 12: /na_lazoch/ - PRIEVAN markery + kluc.txt T9 → KUCHYNA + 12 = kuchyna12
@@ -818,8 +771,10 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 **Aktuálny level:**
 - Level 21: /sekierska_kuchyna/ - kalinka:podkoren → IN PROGRESS
 
-**Vyriešený level 20:**
-- Level 20: /do_dediny/ - Zaježová lazy → KALINKA:PODKOREN, dvor RAR heslo pliesovce → /sekierska_kuchyna/
-
 **Subory ulozene v /home/user/manik/levels/:**
 - 01/ až 20/ - README.md pre každý level
+- 09/ - obsahuje omylom stiahnuté súbory Level 20 (vid 09/README.md)
+- 19/ - fake Level 19 (/vo_vyhliadke/) + real/ podpriečinok, 19b/ - real Level 19 (/9HUo1-PwZ1/)
+- 21/ - aktuálny level
+
+**Všetky credentials 1-21 overené 2026-12-12 (HTTP 200).**

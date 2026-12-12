@@ -21,4 +21,9 @@ Vyskocil si z dielne, zbadal si stareho suseda s dolezitymi informaciami
 - page.html - HTML stranka levelu
 
 ## Dalsi level
-NEZNAMY - kombinacia dominik + rykyncice
+- **Level 09: NEZNAMY** - kombinacia dominik + rykyncice zatial nenasla URL (vid `levels/09/README.md`)
+- Pozor: /do_dediny/ (sever:juh) NIE JE Level 09, je to Level 20
+- **Level 10:** /kopec/ je verejny a bol najdeny cez bit.ly/kafka-vynalezy
+
+## Status
+COMPLETED (Level 08 vyrieseny, nasledujuci Level 09 neznamy)

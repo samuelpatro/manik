@@ -1,45 +1,32 @@
-# Level 09 (Do dediny)
+# Level 09
 
-**URL:** https://manik.sk/hra/do_dediny/
-**Status:** PRÍSTUP ZÍSKANÝ - potrebné nájsť dodatočné súbory
+**URL:** NEZNÁMA
+**Status:** NENÁJDENÝ (preskočený)
 
-## Prihlasovacie údaje
-- **Username:** sever
-- **Password:** juh
+## Dôležitá oprava
+Tento priečinok pôvodne obsahoval analýzu stránky **/do_dediny/**, ale to je v skutočnosti **Level 20**
+(nadpis stránky je "Level 20" a prihlasovacie údaje `sever:juh` pochádzajú z Level 19).
+Overené 2026-12-12:
+- `levels/09/page.html` je bajt po bajte totožný s `levels/20/page.html` (nadpis "Level 20")
+- `levels/09/obrazok.jpg` je totožný s `levels/20/obrazok.jpg`
 
-**Odkiaľ:** Hint "odnavigujú" = navigácia = svetové strany (sever=north, juh=south)
+Celé riešenie /do_dediny/ je v `levels/20/README.md`.
 
-## HTML komentár
-```html
-<!-- Wiktória je kamarátka -->
-```
+## Čo vieme o skutočnom Level 09
+- Level 08 (/pred_domom/) končí hintom "sused a obec ťa odnavigujú ďalej" (sused = **dominik**, obec = **rykyncice**)
+- Level 10 (/kopec/) je verejný (bez hesla) a bol nájdený nezávisle cez `bit.ly/kafka-vynalezy`
+- Popis Level 10: "V lese si objavil tajné laboratórium Ing. Zoltána Kafku" → Level 09 je pravdepodobne cesta do lesa
+  severozápadne od Rykynčíc (zo SME.sk článku c/4868666)
+- Hra sa dá dohrať aj bez Level 09, lebo /kopec/ je verejne dostupný
 
-## Hinty z Level 09
-1. nájdi prvý dôležitý súbor a oprav prvých 8 hexadecimálnych bajtov
-2. získaj všetky lazy
-3. nájdi druhý dôležitý súbor a pomôž si názvom obce
-4. nahraď otáznik
-5. výsledok z dvoch lazov ťa pustí do ďalšieho levelu
+## Skúšané URL (všetky 404)
+- dominik_rykyncice, rykyncice_dominik, dominik-rykyncice, dominik, rykyncice, sused, obec
+- les, v_lese, do_lesa, cez_les, k_lesu, pri_lese, lesik, hora, do_hory, v_horach
+- hradok, na_hradok, na_hradku, pod_hradkom, k_hradku, bzenica, hrad, zrucanina, ruiny
+- severozapad, na_severozapad, sz, za_dedinou, v_dedine, v_rykynciciach
+- kafka, laboratorium, zoltan_kafka, ing_kafka, nedela, zablateny
 
-## Obrazky
-- **obrazok.jpg** - hlavný obrázok s lazom (lúka/čistinka)
-- **dom.jpg** - obrázok domu (lightbox z hlavného obrázka)
-
-## Analýza
-- "laz" v slovenčine = lesná lúka/čistinka
-- Potrebné nájsť dva dôležité súbory
-- Jeden súbor má poškodených prvých 8 hex bajtov
-- Druhý súbor súvisí s názvom obce (Rykynčice?)
-- "Wiktória je kamarátka" - možný hint na súbor
-
-## Skúšané súbory (všetky 404)
-- laz.jpg/rar/zip, lazy.jpg/rar, laz1-20.*, lazy1-20.*
-- wiktoria.*, viktoria.*, kamaratka.*
-- subor.*, file.*, dolezity.*, prvy.*, druhy.*
-- Subdirectories: /lazy/, /laz/, /files/, /subory/
-
-## Ďalší postup
-- Nájsť dva "dôležité súbory"
-- Opraviť prvých 8 hex bajtov prvého súboru
-- Pomôcť si názvom obce pri druhom súbore
-- Nahradiť otáznik v niečom
+## Súbory v priečinku (patria k Level 20)
+- obrazok.jpg, dom.jpg, page.html - kópia stránky /do_dediny/ (Level 20)
+- files/ - kópie dom.jpg a obrazok.jpg (test.rar a test.zip sú tiež len JPEG obrázky)
+- additional_photos.md - poznámky k náhodným fotkám z pôvodného hľadania (nepotrebné)

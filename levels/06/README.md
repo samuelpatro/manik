@@ -5,6 +5,9 @@
 ## Popis
 Na chodbe nesvieti svetlo, lampa je nepouzitelna
 
+## HTML komentar
+`<!-- povodny lampas, ziadna elektrina -->`
+
 ## Riesenie
 1. 7 pismenova vec ktora chyba v lampasi = SVIECKA
 2. SVIECKA bez "I" = SVECKA (6 pismen)

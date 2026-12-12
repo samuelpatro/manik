@@ -54,6 +54,8 @@
 - subor.txt - Base64 encoded (3x)
 - terakota - ZIP s poškodenou hlavičkou
 - 029.jpg - obrázok autobusovej zastávky (z vylet/den3/)
+- extracted/, fixed1-3.zip - opravený ZIP a jeho obsah
+- page.html - HTML stránka levelu (stiahnutá 2026-12-12)
 
 ## Ďalší level
 - **URL:** https://manik.sk/hra/doma_v_izbe/

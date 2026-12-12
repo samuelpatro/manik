@@ -131,5 +131,10 @@ Kompas na obrazku: S (sever/north), J (juh/south), V (východ/east), Z (západ/w
 - **Auth:** sever:juh
 - **Level:** 20
 
+## Súbory
+- `levels/19/` - fake level /vo_vyhliadke/: obrazok.jpg, page.html, dolezite.rar (zbytočná nápoveda), `cyklotrip/` (stiahnuté fotky z reportáže)
+- `levels/19/real/` - súbory real levelu: 01-25.png, 9 stiahnutých súborov (annabal, aquitas, hlaviny, kino, pkpdrink, pomocnica, vlek + .gif verzie, kanadar, blyskavica), výrezy kompasu
+- `levels/19b/` - real level /9HUo1-PwZ1/: obrazok.jpg, page.html, 01-25.png, zoznam, cyklotrip_den1-4.html
+
 ## Status
 **VYRIEŠENÉ ✓**

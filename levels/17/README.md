@@ -189,6 +189,14 @@ HRA by MNK | Slovenska online psychodventura
 ## Status
 **COMPLETED ✓**
 
+## Súbory
+- obrazok.jpg - obrázok doliny (na konci YouTube ID 1hHcWSUxQB8)
+- pomocka, pomocka_decoded.txt - Base64 šablóna a jej dekódovanie
+- riadok, riadok_fixed.rar - RAR s poškodeným headerom a opravená verzia
+- prezident.enc - encipher.it súbor (heslo 1hHcWSUxQB8)
+- decrypt_*.py, simple_decrypt.py - skripty na dešifrovanie encipher.it
+- page.html - HTML stránka levelu (stiahnutá 2026-12-12)
+
 ## Ďalší level
 - **URL:** https://manik.sk/hra/na_vyhliadke/
 - **Auth:** prekrasne:vyhlady

@@ -140,7 +140,7 @@ EnCt29461dc1f9e7e9e5e1d20996c137e37288f0ee0fc9461dc1f9e7e9e5e1d20996cbwfLn5phXAO
 
 ## Ďalší level
 - **URL:** https://manik.sk/hra/kamenista_dolina/
-- **Status:** 401 (credentials neznáme)
+- **Auth:** krcma:skodov (vid RIEŠENIE nižšie)
 
 ## Rozšírené testovanie hesiel (1000+)
 
@@ -170,8 +170,8 @@ EnCt29461dc1f9e7e9e5e1d20996c137e37288f0ee0fc9461dc1f9e7e9e5e1d20996cbwfLn5phXAO
 - Priamy MD5/SHA256 hash ako kľúč
 - AES-CBC, AES-CFB, AES-OFB módy
 
-## Status
-**IN PROGRESS** - Zašifrovaný súbor nájdený, heslo zatiaľ neznáme (1000+ hesiel testovaných)
+## Stav pred dešifrovaním (historické)
+Zašifrovaný súbor nájdený, heslo zatiaľ neznáme (1000+ hesiel testovaných) - neskôr vyriešené heslom **karosa**
 
 ### Čo vieme:
 1. Súbor ZV414BC obsahuje encipher.it šifrovaný text
@@ -278,6 +278,10 @@ Odstránením malého 'u':
 ## Status
 **COMPLETED ✓**
 
+---
+
+# Historické poznámky z hľadania nápisu (pred riešením)
+
 ## Testované kombinácie (1000+)
 Všetky vrátili 401:
 - Bežné slovenské slová s 'u': sukromne, kulturny, bufet, klub, atď.
@@ -359,4 +363,5 @@ Všetky vrátili 401:
 
 ## Ďalší level
 - **URL:** https://manik.sk/hra/kamenista_dolina/
-- **Status:** 401 (credentials z nápisu na plote - zatiaľ nenájdené)
+- **Auth:** krcma:skodov (overené 2026-12-12, vracia 200)
+- **Level:** 17

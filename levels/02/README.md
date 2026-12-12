@@ -5,6 +5,9 @@
 ## Popis
 Zmizli vsetky flase a jedine, co ti zostalo je najstarsi sud.
 
+## HTML komentar
+`<!-- Najdene meno gazdiny pouzi ako URL do dalsieho levelu .. priklad: http://manik.sk/hra/justina/ -->`
+
 ## Riesenie
 Na stene pivnice je napis "Petra" - treba ist na /petra/
 
