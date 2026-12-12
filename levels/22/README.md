@@ -30,7 +30,7 @@ ABCDEFGHIJKLMNOPQRSTUVWXYZ
 79092100590899099934069909
 ```
 
-## Postup (zatiaľ)
+## RIEŠENIE ✓
 
 ### Krok 1: Jeep (hint 1)
 - reportáž manik.sk/vychod/ (Východné Slovensko a Ukrajina), 2. deň, fotka **087.jpg** "vojenský džípik"
@@ -57,21 +57,35 @@ ABCDEFGHIJKLMNOPQRSTUVWXYZ
 - v čase 1:15 a 1:18 zaznie slovo **drevo** (overil Samuel; zo sandboxu sa video nedá stiahnuť)
 - súbor `/festival/drevo` (obyčajný text): **48.477758,19.204857**
 
-### Krok 5: Google Mapy (hint 5, 6) - ROZPRACOVANÉ
-- súradnice = Zaježová (Pliešovce), budova č. 132 podľa OpenStreetMap
-- treba pozrieť Google Mapy / Street View / fotky na tomto mieste: kto alebo čo "leží na priedomí"
-- pomôcka: názov pesničky = **Hudci**; ďalšie nepoužité indície: 'maly domcek', číslo levelu 22
+### Krok 5: Google Mapy (hint 5)
+- súradnice = laz Sekier v Zaježovej; na Google Mapách je tam fotosféra "Sekier Zaježová" (sekier_streetview.jpg)
+- 'maly domcek' = domček na fotke; na priedomí leží **pes**
+- súbor `/festival/pes` (RAR), heslo = názov pesničky **hudci**
+- obsah: "URL do dalsieho levelu je nasledovne http://manik.sk/hra/na_povale/ - Opat budes potrebovat najvacsiu reportaz"
 
-### Hint 7 (pripravené)
-- "Nemci z Lipska, najprv ona, potom on" = zápis cast5/anja.jpg: **ANJA + ANDRÉ** (from Germany, near Leipzig)
+### Krok 6: Meno a heslo (hint 6, 7)
+- najväčšia reportáž (Dukla), zápis cast5/anja.jpg: "originally we're from Germany, near Leipzig ... ANJA + ANDRÉ"
+- "najprv ona, potom on" → **anja:andre** (realm /na_povale/ = "anja")
+- "číslo levelu je nápoveda": Anja a André sú v texte reportáže pri dni 22
+
+**Prihlasovacie údaje pre /na_povale/:**
+- **Username:** anja
+- **Password:** andre
+
+(Overené 2026-12-12: HTTP 200, stránka "Level 23")
 
 ## Súbory
 - page.html, obrazok.jpg
 - festival.rar (heslo e7436oc), krizovka.png, krizovka_riesenie.png
 - mesiac.rar (heslo 306), mesiac.txt
 - jeep_vychod_den2_087.jpg, dukla_cast4_kucka.jpg, dukla_cast5_anja.jpg, dukla_cast5_rado.jpg (slepá ulička)
-- drevo.txt (súradnice)
+- drevo.txt (súradnice), pes.rar (heslo hudci), pes.txt, sekier_streetview.jpg
 - borovicka.enc (heslo kukucka01), decrypt_encipher.py - funkčný dešifrovač encipher.it (`python3 decrypt_encipher.py subor heslo`)
 
+## Ďalší level
+- **URL:** https://manik.sk/hra/na_povale/
+- **Auth:** anja:andre
+- **Level:** 23
+
 ## Status
-**IN PROGRESS**
+**VYRIEŠENÉ ✓**

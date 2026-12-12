@@ -763,9 +763,31 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 
 ---
 
+## Level 22
+@levels/22/README.md
+**URL:** https://manik.sk/hra/festival/
+
+**Autentifikácia:** fattorie / pandea
+
+**RIEŠENIE:**
+1. Jeep z manik.sk/vychod (deň 2, 087.jpg), ŠPZ E 7436 OC → RAR `festival` (heslo e7436oc) → krizovka.png
+2. Nonogram = mesiac → RAR `mesiac` (heslo 306 = súčet riadku legendy s číslom 28) → "najväčší príspevok z najväčšej reportáže"
+3. Dukla cast4/kucka.jpg: bod 5 = borovička, Skype kukucka01 → encipher `borovicka` → YouTube K0ZMNkXl0zQ (Musica Natura - Hudci)
+4. V 1:15 a 1:18 zaznie "drevo" → súbor `drevo` → súradnice 48.477758,19.204857 (Sekier, Zaježová)
+5. Na priedomí leží pes → RAR `pes` (heslo hudci) → URL /na_povale/
+6. Nemci z Lipska: Anja + André
+
+**Prihlasovacie údaje pre /na_povale/:**
+- **Username:** anja
+- **Password:** andre
+
+**Status:** COMPLETED
+
+---
+
 ## Zhrnutie celkoveho postupu
 
-**Dokoncene levely (1-21, okrem neznámeho Level 09):**
+**Dokoncene levely (1-22, okrem neznámeho Level 09):**
 - Level 01: Klucova dierka → /level_02/
 - Level 02: Napis "Petra" → /petra/
 - Level 03: Zla hlavicka → /zahrada/
@@ -790,14 +812,17 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 
 - Level 21: /sekierska_kuchyna/ - osemsmerovka z gréckych pásikov + dolezite.rar (jablka) → FESTIVAL, Fattorie & Pandea → fattorie:pandea
 
+- Level 22: /festival/ - jeep → nonogram mesiac → kucka (borovicka, kukucka01) → YouTube Hudci → drevo → Sekier pes → anja:andre
+
 **Aktuálny level:**
-- Level 22: /festival/ - fattorie:pandea → IN PROGRESS
+- Level 23: /na_povale/ - anja:andre → IN PROGRESS
 
 **Subory ulozene v /home/user/manik/levels/:**
 - 01/ až 20/ - README.md pre každý level
 - 09/ - obsahuje omylom stiahnuté súbory Level 20 (vid 09/README.md)
 - 19/ - fake Level 19 (/vo_vyhliadke/) + real/ podpriečinok, 19b/ - real Level 19 (/9HUo1-PwZ1/)
 - 21/ - Level 21
-- 22/ - aktuálny level
+- 22/ - Level 22
+- 23/ - aktuálny level
 
 **Všetky credentials 1-21 overené 2026-12-12 (HTTP 200).**
