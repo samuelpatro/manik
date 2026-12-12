@@ -21,45 +21,52 @@
 4. z výsledku získaj binárny súbor a oprav ho podľa potreby
 5. 11 miestne heslo ti poradia Oliver Twins
 
-## Doterajšie zistenia (2026-12-12)
+## RIEŠENIE ✓
 
-### obrazok.jpg
-- starý dom s rebríkom na povalu; bez skrytých dát (strings, koniec súboru, EXIF nič)
-- vľavo hore je text prevrátený zvislo (hore nohami); po prevrátení: **17' 27°**
+### Krok 1: Mapa a súradnice (hint 1)
+- obrazok.jpg: vľavo hore je text prevrátený zvislo; po prevrátení **17' 27°**
+- `/na_povale/mapa.jpg` (19 980 528 B, 5998x6040, nie je v repozitári kvôli veľkosti) = turistická mapa Javorie - Ostrôžky 1:50 000
+- priesečník 19°17' / 48°27' leží na svahu vrchu **Javorie** (1044 m) → súbor `/na_povale/javorie`
+- (názvy pri priesečníku ako korensky_vrch, 840, blyskavica, chrastiecky boli 404; správne je meno vrchu)
 
-### mapa.jpg (hint 1)
-- `/na_povale/mapa.jpg` existuje (19 980 528 B, 5998x6040, nie je v repozitári kvôli veľkosti)
-- turistická mapa Javorie - Ostrôžky 1:50 000, sieť po 1': dĺžka 19°03' až 19°33', šírka 48°15,5' až 48°36'
-- kalibrácia: 19°17' = x 2850, 19°27' = x 4783, 48°27' = y 2685, 48°17' = y 5570 (cca 193 px/min vodorovne, 290 px/min zvislo)
-- v súbore nie sú žiadne pripojené dáta ani komentáre
+### Krok 2: Programovanie a hranie (hint 2)
+- `javorie` = hex text → `POKE1024,4:POKE1025,9:POKE1026,26:POKE1027,26:POKE1028,25:POKE1030,55`
+- Commodore 64 BASIC, 1024 = začiatok obrazovej pamäte; screen kódy 4,9,26,26,25 = DIZZY, 55 = 7 → **DIZZY 7**
+- Dizzy 7 = Crystal Kingdom Dizzy
 
-### Kandidáti na miesto zo súradníc
-| dĺžka | šírka | čo je pri priesečníku |
-|-------|-------|------------------------|
-| 19°17' | 48°27' | svah pod Javorím: nápis "Korenský vrch", vrstevnica "840" hore nohami, blízko Blýskavica, Panský vŕšok |
-| 19°27' | 48°17' | "Chrastiečky", Strieborná 296,0, Horná Strehová |
-| 19°17' | 48°17' | Kaní vrch 483,9, Cífra |
-| 19°27' | 48°27' | Dlhá úboč, Laz, Vrchovina 784,9 |
-
-### Skúšané názvy súborov v /na_povale/ (všetky 404)
-mapa, korensky_vrch, korensky-vrch, korenskyvrch, korensky, 840, 048, chrastiecky, blyskavica, sajov_laz, sajov-laz, suradnice, dylan
-
-### Krok 1 VYRIEŠENÝ: súbor `javorie`
-- priesečník 19°17' / 48°27' leží na svahu vrchu **Javorie** (1044 m), po ktorom je pomenovaná aj celá mapa
-- `/na_povale/javorie` (138 B) = hex text → `POKE1024,4:POKE1025,9:POKE1026,26:POKE1027,26:POKE1028,25:POKE1030,55`
-- Commodore 64 BASIC, 1024 = začiatok obrazovej pamäte, screen kódy 4,9,26,26,25 = D,I,Z,Z,Y a 55 = 7 → na obrazovke **DIZZY 7**
-- Dizzy 7 = Crystal Kingdom Dizzy (hint 2: programovanie a hranie)
-
-### Krok 2 (hint 3): Dylan → noviny
-- v Crystal Kingdom Dizzy dá Dylan Dizzymu **noviny** (NEWSPAPER)
+### Krok 3: Dylan (hint 3)
+- v Crystal Kingdom Dizzy dá Dylan Dizzymu **noviny**
 - `/na_povale/newspaper` → "Nasiel si spravne, ale hladaj po slovensky ;-)"
-- `/na_povale/noviny` → **`ID: /7075228/`**
-- rovnaký vzor ako Level 08: ID článku na SME.sk → https://www.sme.sk/c/7075228/ (sandbox sa na sme.sk nedostane, treba otvoriť v prehliadači)
+- `/na_povale/noviny` → `ID: /7075228/` → článok SME.sk https://www.sme.sk/c/7075228/ "Dylan ti podal pokrčené noviny" (autor MNK, 10.12.2012)
+- sandbox sa na sme.sk nedostane, text článku poslal Samuel
 
-### Otvorené otázky
-- prečo je pri 27 znak stupňa (°) a nie minúty: možno nejde o dvojicu minút zo siete mapy
-- názov súboru môže mať príponu alebo byť zložený priamo zo súradníc
-- hinty 2-5 ukazujú na ZX Spectrum a hry Dizzy (Oliver Twins, postava Dylan; 11 znakov = možno "codemasters")
+### Krok 4: Binárny súbor (hint 4)
+- článok obsahuje Base64 blok (3206 B po dekódovaní), začína `00 61 72 21` = RAR s vynulovaným prvým bajtom
+- oprava: prvý bajt 0x00 → 0x52 ("Rar!")
+
+### Krok 5: Heslo (hint 5)
+- 11 miestne heslo od Oliver Twins = vydavateľ ich hier **codemasters**
+- obsah: súbor `url` (PNG 400x180): "http://manik.sk/hra/na_hrebeni - Podarilo sa ti dekodovat URL do dalsieho levelu avsak ti stale chyba meno a heslo"
+
+### Krok 6: Meno a heslo
+- slová zo správy sú názvy súborov: `/na_povale/meno` = hex `7072656b7261736e65` = **prekrasne**, `/na_povale/heslo` = hex `7679686c616479` = **vyhlady**
+- rovnaké údaje ako pre Level 18 (HTML komentár: "vyuzi predchadzajuce schopnosti")
+
+**Prihlasovacie údaje pre /na_hrebeni/:**
+- **Username:** prekrasne
+- **Password:** vyhlady
+
+(Overené 2026-12-12: HTTP 200, stránka "Level 24")
+
+## Súbory
+- page.html, obrazok.jpg
+- javorie, newspaper, noviny, meno, heslo - súbory zo servera
+- noviny_sme.bin (Base64 z článku dekódovaný), noviny_fixed.rar (opravená hlavička, heslo codemasters), url.png (obsah archívu)
+
+## Ďalší level
+- **URL:** https://manik.sk/hra/na_hrebeni/
+- **Auth:** prekrasne:vyhlady
+- **Level:** 24
 
 ## Status
-**IN PROGRESS**
+**VYRIEŠENÉ ✓**

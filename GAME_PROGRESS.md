@@ -785,9 +785,30 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 
 ---
 
+## Level 23
+@levels/23/README.md
+**URL:** https://manik.sk/hra/na_povale/
+
+**Autentifikácia:** anja / andre
+
+**RIEŠENIE:**
+1. Prevrátený text 17' 27° + mapa.jpg → vrch Javorie → súbor `javorie`
+2. Hex → C64 POKE do obrazovej pamäte = DIZZY 7 (Crystal Kingdom Dizzy)
+3. Dylan dáva noviny → súbor `noviny` → ID 7075228 → článok SME.sk s Base64
+4. Base64 = RAR s vynulovaným prvým bajtom, heslo **codemasters** → URL /na_hrebeni/
+5. Súbory `meno` a `heslo` (hex) → prekrasne / vyhlady
+
+**Prihlasovacie údaje pre /na_hrebeni/:**
+- **Username:** prekrasne
+- **Password:** vyhlady
+
+**Status:** COMPLETED
+
+---
+
 ## Zhrnutie celkoveho postupu
 
-**Dokoncene levely (1-22, okrem neznámeho Level 09):**
+**Dokoncene levely (1-23, okrem neznámeho Level 09):**
 - Level 01: Klucova dierka → /level_02/
 - Level 02: Napis "Petra" → /petra/
 - Level 03: Zla hlavicka → /zahrada/
@@ -814,8 +835,10 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 
 - Level 22: /festival/ - jeep → nonogram mesiac → kucka (borovicka, kukucka01) → YouTube Hudci → drevo → Sekier pes → anja:andre
 
+- Level 23: /na_povale/ - mapa Javorie → DIZZY 7 → noviny → SME.sk RAR (codemasters) → meno/heslo → prekrasne:vyhlady
+
 **Aktuálny level:**
-- Level 23: /na_povale/ - anja:andre → IN PROGRESS
+- Level 24: /na_hrebeni/ - prekrasne:vyhlady → IN PROGRESS
 
 **Subory ulozene v /home/user/manik/levels/:**
 - 01/ až 20/ - README.md pre každý level
@@ -823,6 +846,7 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 - 19/ - fake Level 19 (/vo_vyhliadke/) + real/ podpriečinok, 19b/ - real Level 19 (/9HUo1-PwZ1/)
 - 21/ - Level 21
 - 22/ - Level 22
-- 23/ - aktuálny level
+- 23/ - Level 23
+- 24/ - aktuálny level
 
 **Všetky credentials 1-21 overené 2026-12-12 (HTTP 200).**
