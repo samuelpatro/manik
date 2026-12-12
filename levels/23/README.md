@@ -50,6 +50,12 @@ mapa, korensky_vrch, korensky-vrch, korenskyvrch, korensky, 840, 048, chrastieck
 - Commodore 64 BASIC, 1024 = začiatok obrazovej pamäte, screen kódy 4,9,26,26,25 = D,I,Z,Z,Y a 55 = 7 → na obrazovke **DIZZY 7**
 - Dizzy 7 = Crystal Kingdom Dizzy (hint 2: programovanie a hranie)
 
+### Krok 2 (hint 3): Dylan → noviny
+- v Crystal Kingdom Dizzy dá Dylan Dizzymu **noviny** (NEWSPAPER)
+- `/na_povale/newspaper` → "Nasiel si spravne, ale hladaj po slovensky ;-)"
+- `/na_povale/noviny` → **`ID: /7075228/`**
+- rovnaký vzor ako Level 08: ID článku na SME.sk → https://www.sme.sk/c/7075228/ (sandbox sa na sme.sk nedostane, treba otvoriť v prehliadači)
+
 ### Otvorené otázky
 - prečo je pri 27 znak stupňa (°) a nie minúty: možno nejde o dvojicu minút zo siete mapy
 - názov súboru môže mať príponu alebo byť zložený priamo zo súradníc
