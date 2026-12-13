@@ -838,7 +838,7 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 - Level 23: /na_povale/ - mapa Javorie → DIZZY 7 → noviny → SME.sk RAR (codemasters) → meno/heslo → prekrasne:vyhlady
 
 **Aktuálny level:**
-- Level 24: /na_hrebeni/ - prekrasne:vyhlady → IN PROGRESS (prerušené 2026-12-12: nájdené HIPOLOGIA z Wingdings a LIPA v hlavičke JPEG, ďalšie kroky v levels/24/README.md)
+- Level 24: /na_hrebeni/ - prekrasne:vyhlady → IN PROGRESS (2026-12-13: URL ďalšieho levelu nájdená = /hra/timrava/ z opavučinovanej tabule Timravy, chýba meno a heslo z "5 nádob"; viď levels/24/README.md)
 
 **Subory ulozene v /home/user/manik/levels/:**
 - 01/ až 20/ - README.md pre každý level

@@ -51,7 +51,18 @@ IG5
 - pavučiny na obrázkoch starších levelov: nič použiteľné (viditeľné len na lampáši v Level 06)
 - krajina na fotke vyzerá ako karpatská polonina (možno Ukrajina), "celok" môže byť aj geomorfologický celok (neoverené)
 
-## Ďalšie kroky (stav pri prerušení 2026-12-12)
+## PRIELOM (2026-12-13): URL ďalšieho levelu
+- "pavučiny zanechané časom" NIE sú Wayback Machine, ale **pavučiny na fotkách v Manikových reportážach**
+- manik.sk/cyklotrip/den3/027.jpg (popis ".. pavučinky jak na halloween ..") = opavučinovaná pamätná tabuľa:
+  "Tu sa 2.X.1867 narodila a do roku 1909 žila BOŽENA SLANČÍKOVÁ **TIMRAVA** slovenská spisovateľka"
+- najväčšie meno na tabuli = TIMRAVA → **https://manik.sk/hra/timrava/** existuje (401, realm "manik") = Level 25
+- ďalšie fotky s pavučinami (zatiaľ nepoužité): vylet/den5/071.jpg (zaváraninový pohár v pavučinách na starej horárni pri Pražskom mlyne),
+  vylet/den5/072.jpg (tabule PRAŽSKÝ MLYN 385 m, LENTVORSKÝ MLYN, LYSEC, LYSEC 716 m), vylet/den2/027.jpg (pavučina v lese)
+- skúšané adresy (404): /hra/prazsky_mlyn/, /hra/lentvorsky_mlyn/, /hra/lysec/
+- **chýba meno a heslo**: "5 nádob ťa pustí ďalej" + "štyri mená z celku" (LIPA, HIPOLOGIA a blok LS0/aW5/cm1/IG5 ešte nie sú vysvetlené)
+- web.archive.org a staré stránky hry (popis.html, vitazi.html) boli slepá ulička
+
+## Ďalšie kroky (stav pri prerušení 2026-12-12, čiastočne prekonané)
 **Otvorené hinty**
 - hint 1: tri zo štyroch "mien" chýbajú (zatiaľ len LIPA z hlavičky JPEG); nevieme, čo je "celok"
 - hint 2: čo presne sú "pavučiny zanechané časom" (Wayback Machine? písmo Webdings, kde `"` = pavučina? pavučiny na fotke?)
@@ -71,6 +82,7 @@ IG5
 
 ## Súbory
 - page.html, obrazok.jpg
+- cyklotrip_den3_027_timrava.jpg, vylet_den5_071_pavuciny.jpg, vylet_den5_072_tabule.jpg - fotky s pavučinami z reportáží
 
 ## Status
 **IN PROGRESS**
