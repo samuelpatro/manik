@@ -41,8 +41,15 @@
   čiastkové technické poznámky (priamo na prechod do `/hra/timrava/` stačili
   `TIMRAVA` a `pitna:voda`).
 
+## Zdroj a overenie (2026-12-20)
+Riešenie krokov "pôvod fotky" a "5 nádob" je **prevzaté z externého zdroja** (cudzie riešenie, nie vlastné). Stav overenia:
+- OVERENÉ: tabuľa TIMRAVA na cyklotrip/den3/027.jpg (fotka v repozitári) a existencia /hra/timrava/ (401, 2026-12-13)
+- OVERENÉ z uložených stránok reportáží: popis cyklotrip/den3/045.jpg je ".. hen ho, aj tu majú pitnú vodu ..", popis ukrajina/den04/056.jpg je ".. prekrásne divoké kone .." (055: ".. divoké kone pod Tempou ..")
+- NEOVERENÉ: obsah fotky 045.jpg (5 nádob, nápis PITNÁ VODA) a login `pitna:voda` (20.12.2026 bol manik.sk zo sandboxu nedostupný, spojenie zamrzne pri TLS)
+- nevysvetlené ostáva: "štyri mená z celku", LIPA, HIPOLOGIA a blok LS0/aW5/cm1/IG5 (v externom texte je tretí riadok uvedený ako `cml`)
+
 ## Slepé uličky (pre poriadok)
 - web.archive.org / stará verzia hry (vitazi.html, popis.html, leonardo/) – nesúvisí
 - skúšané a neexistujúce: súbory hipologia, lipa, LIPA, celok, LS0, aW5, cm1, IG5; adresy /hra/hipologia/, /hra/prazsky_mlyn/, /hra/lentvorsky_mlyn/, /hra/lysec/
 
-**Status:** COMPLETED — `/hra/timrava/` (`pitna:voda`) = Level 25 (HTTP 200)
+**Status:** COMPLETED podľa externého riešenia — `/hra/timrava/` (`pitna:voda`) = Level 25; login treba ešte raz overiť
