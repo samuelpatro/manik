@@ -15,10 +15,10 @@ Solve all levels of the puzzle game and document progress.
 ├── CLAUDE.md          - This file (project overview & instructions)
 ├── GAME_PROGRESS.md   - Detailed progress, solutions, and current status
 └── levels/            - Downloaded assets and analysis per level
-    ├── 01/ - 23/      - Solved levels (README.md + downloaded files each)
+    ├── 01/ - 24/      - Solved levels (README.md + downloaded files each)
     │   ├── 09/        - Level 9 URL never found (old files there are copies of Level 20)
     │   └── 19b/       - Real Level 19 (/9HUo1-PwZ1/), 19/ is the fake one
-    └── 24/            - Current level (IN PROGRESS)
+    └── 25/            - Current level (IN PROGRESS, /hra/timrava/, pitna:voda)
 ```
 
 ## Where To Find Information
@@ -100,6 +100,6 @@ Pri každom obrázku VŽDY skontroluj:
 @GAME_PROGRESS.md
 
 ### Current Level (auto-load latest only)
-@levels/24/README.md
+@levels/25/README.md
 
-**Note:** Previous level READMEs are available at `levels/01/` through `levels/23/`. Check them if you need context about solved puzzles or patterns used in earlier levels.
+**Note:** Previous level READMEs are available at `levels/01/` through `levels/24/`. Check them if you need context about solved puzzles or patterns used in earlier levels.

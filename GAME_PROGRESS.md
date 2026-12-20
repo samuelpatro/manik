@@ -806,9 +806,28 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 
 ---
 
+## Level 24
+@levels/24/README.md
+**URL:** https://manik.sk/hra/na_hrebeni/
+
+**Autentifikácia:** prekrasne / vyhlady
+
+**RIEŠENIE:**
+1. "pavučiny zanechané časom" = fotky s pavučinami v Manikových reportážach
+2. cyklotrip/den3/027.jpg: opavučinovaná pamätná tabuľa, najväčšie meno **TIMRAVA** → URL /timrava/
+3. cyklotrip/den3/045.jpg: 5 hliníkových nádob pri cisterne s nápisom **PITNÁ VODA**
+
+**Prihlasovacie údaje pre /timrava/:**
+- **Username:** pitna
+- **Password:** voda
+
+**Status:** COMPLETED
+
+---
+
 ## Zhrnutie celkoveho postupu
 
-**Dokoncene levely (1-23, okrem neznámeho Level 09):**
+**Dokoncene levely (1-24, okrem neznámeho Level 09):**
 - Level 01: Klucova dierka → /level_02/
 - Level 02: Napis "Petra" → /petra/
 - Level 03: Zla hlavicka → /zahrada/
@@ -837,8 +856,10 @@ X pozície: 2, 2, 3, 2, 3, 2, 1
 
 - Level 23: /na_povale/ - mapa Javorie → DIZZY 7 → noviny → SME.sk RAR (codemasters) → meno/heslo → prekrasne:vyhlady
 
+- Level 24: /na_hrebeni/ - fotky s pavučinami v reportážach → tabuľa TIMRAVA = URL, 5 nádob pri cisterne PITNÁ VODA → pitna:voda
+
 **Aktuálny level:**
-- Level 24: /na_hrebeni/ - prekrasne:vyhlady → IN PROGRESS (2026-12-13: URL ďalšieho levelu nájdená = /hra/timrava/ z opavučinovanej tabule Timravy, chýba meno a heslo z "5 nádob"; viď levels/24/README.md)
+- Level 25: /timrava/ - pitna:voda → IN PROGRESS
 
 **Subory ulozene v /home/user/manik/levels/:**
 - 01/ až 20/ - README.md pre každý level
