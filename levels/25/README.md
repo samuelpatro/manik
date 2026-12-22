@@ -54,6 +54,11 @@ Overené 2026-12-22: HTTP 200, stránka "Level 25".
 - `254` z hlavičky underwood.jpg = strana kázne Juliusa Bodnára
 
 ## Pracovné úvahy (nepotvrdené)
+- **iný autor s Underwoodom = Janko Jesenský**: v jeho Pamätnom dome v **Bánovciach nad Bebravou** (obnovený, otvorený 15.6.2026)
+  je v pracovni písací stroj Underwood; Jesenský ho používal aj v Bratislave (teraz.sk, historik Trenčianskeho múzea M. Štepo)
+- kandidát na mesto (hint 2/3): **Bánovce nad Bebravou** → hľadať V3S na Štefánikovej ulici (Street View)
+- posledná próza Jesenského podľa sk.wikipedia: *Strach* (1946, posmrtne); hrdina zatiaľ nezistený (zlatyfond.sme.sk blokuje sandbox)
+- *Demokrati* (román, 1934-38) - hrdina Dr. Landík (román, nie novela)
 - hint 7 + `&*#$%\` / `wI=mES`: možno súvisí s formátom/šifrou výsledného súboru ("prvý znak je #")
 - hint 8 "úsmev ;)" - smajlík
 - V3S na Štefánikovej ulici = Google Street View (sandbox ho nevie otvoriť)
