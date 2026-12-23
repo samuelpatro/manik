@@ -54,10 +54,13 @@ Overené 2026-12-22: HTTP 200, stránka "Level 25".
 - `254` z hlavičky underwood.jpg = strana kázne Juliusa Bodnára
 
 ## Pracovné úvahy (nepotvrdené)
-- **iný autor s Underwoodom = Janko Jesenský**: v jeho Pamätnom dome v **Bánovciach nad Bebravou** (obnovený, otvorený 15.6.2026)
-  je v pracovni písací stroj Underwood; Jesenský ho používal aj v Bratislave (teraz.sk, historik Trenčianskeho múzea M. Štepo)
-- kandidát na mesto (hint 2/3): **Bánovce nad Bebravou** → hľadať V3S na Štefánikovej ulici (Street View)
-- posledná próza Jesenského podľa sk.wikipedia: *Strach* (1946, posmrtne); hrdina zatiaľ nezistený (zlatyfond.sme.sk blokuje sandbox)
+- kandidát na "iného autora" s Underwoodom: **Janko Jesenský** (NEPOTVRDENÉ). V jeho Pamätnom dome v Bánovciach nad Bebravou
+  (otvorený 15.6.2026) je v pracovni písací stroj Underwood (teraz.sk). Nemá však zjavné spojenie s Timravou ani Novohradom.
+- **Bánovce nad Bebravou sú nepravdepodobné** ako mesto z hintu 2/3: OSM tam nemá ulicu "Štefánikova" (len M. R. Štefánika v Malých Chlievanoch).
+  OSM má "Štefánikova" v Divíne a Lovinobani (okres Lučenec). Timravina oblasť: Polichno (rodisko), Ábelová (Pamätný dom, bývalá fara),
+  Lučenec (zomrela 1951) → mesto z hintu 2 je skôr **Lučenec** alebo okolie (nepotvrdené).
+- Jesenského "posledná novela" je nejasná: Zlatý fond (Spisy III, 1957) uvádza posmrtne vydané novely "Strach", "Prefúkaná sláva",
+  "Dva medvede", "Železničné nešťastie", "Kvôli lepšej kvalifikácii"; posledná v zbierke "Novely" je "Gazdiná". Hrdina zatiaľ nezistený.
 - *Demokrati* (román, 1934-38) - hrdina Dr. Landík (román, nie novela)
 - hint 7 + `&*#$%\` / `wI=mES`: možno súvisí s formátom/šifrou výsledného súboru ("prvý znak je #")
 - hint 8 "úsmev ;)" - smajlík
