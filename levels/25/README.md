@@ -66,6 +66,10 @@ Overené 2026-12-22: HTTP 200, stránka "Level 25".
   jediná anomália je APP0 v underwood.jpg (`00 32 35 34 00` = "\0254\0" namiesto "JFIF\0"). HTML nemá ďalšie skryté prvky.
 - Samuel na Street View nenašiel V3S na začiatku Štefánikovej v Lovinobani ani v Divíne (oslabené, nie vylúčené).
 - OSM "Štefánikova" ďalej: **Liptovský Mikuláš** (= Liptovský Sv. Mikuláš z kazatel.jpg, "aktuálne" meno mesta?), **Tisovec**.
+- Úseky Štefánikovej podľa OSM (V3S zatiaľ nikde nepotvrdená):
+  - Liptovský Mikuláš (Palúdzka): 49.090892,19.600952 → 49.091150,19.605485 (~330 m); krátky úsek 49.090541,19.608691 → 49.090364,19.609434 (~60 m)
+  - Tisovec: 48.674294,19.946512 → 48.676516,19.945614 (~250 m)
+  - Lovinobaňa, Divín: Samuel 24.12. "nevidim tam nic moc"
 - Manik v reportáži vychod/den5 spomína obec Pichné, kde ľudia "zbierajú V3Sky" (asi nesúvisí, nie je to Štefánikova).
 - hint 7 + `&*#$%\` / `wI=mES`: možno súvisí s formátom/šifrou výsledného súboru ("prvý znak je #")
 - hint 8 "úsmev ;)" - smajlík
