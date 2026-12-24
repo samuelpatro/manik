@@ -62,6 +62,11 @@ Overené 2026-12-22: HTTP 200, stránka "Level 25".
 - Jesenského "posledná novela" je nejasná: Zlatý fond (Spisy III, 1957) uvádza posmrtne vydané novely "Strach", "Prefúkaná sláva",
   "Dva medvede", "Železničné nešťastie", "Kvôli lepšej kvalifikácii"; posledná v zbierke "Novely" je "Gazdiná". Hrdina zatiaľ nezistený.
 - *Demokrati* (román, 1934-38) - hrdina Dr. Landík (román, nie novela)
+- **Kontrola 2026-12-24:** stránka a všetky 3 obrázky sú bajt po bajte rovnaké ako 22.12.; žiadne dáta za EOI, žiadne komentáre/EXIF;
+  jediná anomália je APP0 v underwood.jpg (`00 32 35 34 00` = "\0254\0" namiesto "JFIF\0"). HTML nemá ďalšie skryté prvky.
+- Samuel na Street View nenašiel V3S na začiatku Štefánikovej v Lovinobani ani v Divíne (oslabené, nie vylúčené).
+- OSM "Štefánikova" ďalej: **Liptovský Mikuláš** (= Liptovský Sv. Mikuláš z kazatel.jpg, "aktuálne" meno mesta?), **Tisovec**.
+- Manik v reportáži vychod/den5 spomína obec Pichné, kde ľudia "zbierajú V3Sky" (asi nesúvisí, nie je to Štefánikova).
 - hint 7 + `&*#$%\` / `wI=mES`: možno súvisí s formátom/šifrou výsledného súboru ("prvý znak je #")
 - hint 8 "úsmev ;)" - smajlík
 - V3S na Štefánikovej ulici = Google Street View (sandbox ho nevie otvoriť)
